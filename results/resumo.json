@@ -1,0 +1,512 @@
+{
+  "config": {
+    "seed": 2202982245,
+    "n_sorteios": 10000,
+    "inicial": 10,
+    "teto": 100000,
+    "sorteio_onde_atinge_teto": 15,
+    "tempo_simulacao_s": 51.79143524169922
+  },
+  "totais": {
+    "total_tickets": 998763830,
+    "total_sena": 18,
+    "total_quina": 6357,
+    "total_quadra": 428079,
+    "n_sorteios_com_sena": 18
+  },
+  "uniformidade_dezenas": {
+    "estatistica_qui2": 46.92800000000001,
+    "graus_liberdade": 59,
+    "p_valor": 0.8718438365345517,
+    "uniforme_a_5pct": true
+  },
+  "comparacao_empirico_teorico": {
+    "total_tickets": 998763830,
+    "sena": {
+      "categoria": "sena",
+      "prob_teorica": 1.997448858318156e-08,
+      "prob_empirica": 1.802227860013713e-08,
+      "ocorrencias_observadas": 18,
+      "ocorrencias_esperadas": 19.94979671962969,
+      "razao_obs_esperado": 0.9022648327182614
+    },
+    "quina": {
+      "categoria": "quina",
+      "prob_teorica": 6.4717343009508255e-06,
+      "prob_empirica": 6.36486805894843e-06,
+      "ocorrencias_observadas": 6357,
+      "ocorrencias_esperadas": 6463.73413716002,
+      "razao_obs_esperado": 0.9834872327829196
+    },
+    "quadra": {
+      "categoria": "quadra",
+      "prob_teorica": 0.0004287523974379922,
+      "prob_empirica": 0.00042860883338156127,
+      "ocorrencias_observadas": 428079,
+      "ocorrencias_esperadas": 428222.38658685127,
+      "razao_obs_esperado": 0.9996651585920248
+    }
+  },
+  "sub_estudo_padrao_premiados": {
+    "n_sorteios": 150,
+    "bilhetes_por_sorteio": 3000,
+    "total_bilhetes": 450000,
+    "total_sena": 0,
+    "total_quina": 2,
+    "total_quadra": 188,
+    "freq_dezenas_premiados": [
+      20,
+      18,
+      20,
+      17,
+      23,
+      12,
+      14,
+      15,
+      14,
+      21,
+      21,
+      19,
+      16,
+      20,
+      22,
+      24,
+      17,
+      22,
+      21,
+      16,
+      13,
+      15,
+      23,
+      13,
+      20,
+      21,
+      17,
+      17,
+      14,
+      16,
+      28,
+      20,
+      27,
+      17,
+      22,
+      25,
+      19,
+      13,
+      14,
+      16,
+      18,
+      21,
+      22,
+      18,
+      17,
+      20,
+      17,
+      18,
+      25,
+      26,
+      12,
+      16,
+      24,
+      13,
+      21,
+      16,
+      22,
+      30,
+      15,
+      27
+    ],
+    "freq_dezenas_todos": [
+      44978,
+      44893,
+      45171,
+      45030,
+      45031,
+      45040,
+      45088,
+      45420,
+      44765,
+      44841,
+      44771,
+      45103,
+      44976,
+      45095,
+      44866,
+      44908,
+      44821,
+      45090,
+      45251,
+      44819,
+      44939,
+      44894,
+      44588,
+      45019,
+      45157,
+      45270,
+      45062,
+      45181,
+      44765,
+      45064,
+      45012,
+      44992,
+      44908,
+      44966,
+      44732,
+      44975,
+      45043,
+      44721,
+      45306,
+      45285,
+      45289,
+      45390,
+      45007,
+      45061,
+      44833,
+      45022,
+      44992,
+      44975,
+      45025,
+      44879,
+      44786,
+      44576,
+      44916,
+      45054,
+      45343,
+      45251,
+      45060,
+      44928,
+      44814,
+      44963
+    ],
+    "teste_padrao": {
+      "estatistica_qui2": 57.18617208907787,
+      "graus_liberdade": 59,
+      "p_valor": 0.5426609645605508,
+      "cramer_v": 0.00460218032422628,
+      "significativo_a_5pct": false,
+      "efeito_desprezivel": true
+    }
+  },
+  "fechamento_exemplo_garantia_quadra": {
+    "pool": [
+      4,
+      16,
+      26,
+      29,
+      30,
+      36,
+      37,
+      41,
+      42,
+      59
+    ],
+    "garantia": 4,
+    "tamanho_bilhete": 6,
+    "n_bilhetes": 23,
+    "n_bilhetes_fechamento_completo": 210,
+    "reducao_pct": 89.04761904761904
+  },
+  "fechamento_exemplo_garantia_quina": {
+    "pool": [
+      2,
+      14,
+      19,
+      46,
+      51,
+      53,
+      56,
+      57
+    ],
+    "garantia": 5,
+    "tamanho_bilhete": 6,
+    "n_bilhetes": 12,
+    "n_bilhetes_fechamento_completo": 28,
+    "reducao_pct": 57.14285714285714
+  },
+  "jogos_finais_aleatorios": [
+    [
+      4,
+      10,
+      12,
+      18,
+      21,
+      57
+    ],
+    [
+      5,
+      30,
+      35,
+      43,
+      44,
+      60
+    ],
+    [
+      5,
+      22,
+      26,
+      44,
+      52,
+      59
+    ],
+    [
+      7,
+      10,
+      11,
+      42,
+      46,
+      57
+    ],
+    [
+      12,
+      14,
+      16,
+      28,
+      46,
+      49
+    ],
+    [
+      3,
+      4,
+      7,
+      16,
+      20,
+      47
+    ]
+  ],
+  "marcos_sena": [
+    {
+      "sorteio_idx": 121,
+      "dezenas": [
+        9,
+        32,
+        33,
+        38,
+        58,
+        60
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 677,
+      "dezenas": [
+        18,
+        21,
+        33,
+        41,
+        48,
+        56
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 1787,
+      "dezenas": [
+        2,
+        6,
+        15,
+        16,
+        20,
+        33
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 2268,
+      "dezenas": [
+        5,
+        14,
+        28,
+        33,
+        41,
+        58
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 2831,
+      "dezenas": [
+        18,
+        21,
+        26,
+        27,
+        41,
+        53
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 3818,
+      "dezenas": [
+        2,
+        3,
+        18,
+        23,
+        50,
+        51
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 4289,
+      "dezenas": [
+        9,
+        45,
+        47,
+        48,
+        52,
+        53
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 5193,
+      "dezenas": [
+        5,
+        14,
+        15,
+        22,
+        29,
+        41
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 5506,
+      "dezenas": [
+        6,
+        14,
+        33,
+        43,
+        44,
+        51
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 5566,
+      "dezenas": [
+        8,
+        14,
+        18,
+        37,
+        44,
+        59
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 7093,
+      "dezenas": [
+        4,
+        14,
+        18,
+        33,
+        39,
+        53
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 7431,
+      "dezenas": [
+        2,
+        7,
+        11,
+        33,
+        38,
+        52
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 7445,
+      "dezenas": [
+        11,
+        13,
+        26,
+        38,
+        48,
+        50
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 7932,
+      "dezenas": [
+        1,
+        33,
+        36,
+        39,
+        52,
+        56
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 8353,
+      "dezenas": [
+        12,
+        18,
+        28,
+        29,
+        42,
+        60
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 8489,
+      "dezenas": [
+        14,
+        23,
+        34,
+        40,
+        45,
+        52
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 8936,
+      "dezenas": [
+        15,
+        36,
+        51,
+        54,
+        56,
+        57
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    },
+    {
+      "sorteio_idx": 9652,
+      "dezenas": [
+        1,
+        15,
+        18,
+        25,
+        34,
+        38
+      ],
+      "n_bilhetes_premiados_sena": 1,
+      "n_tickets_no_sorteio": 100000
+    }
+  ]
+}
